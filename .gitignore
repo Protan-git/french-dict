@@ -1,0 +1,10 @@
+@'
+words.db
+.venv/
+.env
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+Thumbs.db
+'@ | Out-File -FilePath .gitignore -Encoding utf8
